@@ -1,1 +1,1 @@
-[매체 연동 가이드](https://github.com/id8-io/integration-guide/wiki/Integration-Guide)
+[매체 연동 가이드](https://github.com/id8-io/integration-guide/wiki/대체%20연동%20가이드)
