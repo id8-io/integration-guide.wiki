@@ -24,7 +24,7 @@ IDEATE 콘솔에서 발급 혹은 IDEATE 관리자에게 발급 받은 키가 �
 <html>
   <head></head>
   <body>
-    ... contents ...
+    (... contents ...)
 
     <script src="https://id8.co.kr/pub.js?key={key}"></script>
     <script>
@@ -32,7 +32,8 @@ IDEATE 콘솔에서 발급 혹은 IDEATE 관리자에게 발급 받은 키가 �
         ID8.init();
 
         ID8.banner([
-          {canvasId: 'div#id', width: '240px', height: '50px', affilationId: '하위 ID'}
+          {canvasId: 'div#id', width: '240px', height: '50px', affilationId: '하위 ID'},
+          {canvasId: 'div#id2', width: '240px', height: '50px', affilationId: '하위 ID'}
         ]);
         // or
 
