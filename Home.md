@@ -1,1 +1,1 @@
-Welcome to the integration-guide!
+[매체 연동 가이드](https://github.com/id8-io/integration-guide/wiki/Integration-Guide)
