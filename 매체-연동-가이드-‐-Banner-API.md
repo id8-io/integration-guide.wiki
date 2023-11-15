@@ -7,8 +7,10 @@ IAB는 온라인 마케팅 표준화 등을 진행하는 협회로 RTB 표준화
 
 IAB OpenRTB API 2.5
 * https://iabtechlab.com/standards/openrtb/
+
 IAB OpenRTB Dynamic Native Ads API 1.2
 * https://iabtechlab.com/standards/openrtb-native/
+
 IAB Video Ad Serving Template(VAST) 3.0
 * https://iabtechlab.com/standards/vast/
 
