@@ -6,7 +6,7 @@
 배너를 노출하기 위해 아래와 같이 스크립트를 삽입해주세요.
 
 ```html
-<script src="https://id8.co.kr/pub.js?pc={pub_code}&ac={area_code}"></script>
+<script src="https://{domain}/pub.js?pc={pub_code}&ac={area_code}"></script>
 ```
 
 삽입된 스크립트 후에 init 함수 호출 후 banner(..)를 호출하면 광고 지면이 초기화되면서 광고 노출이 시작됩니다.
@@ -36,7 +36,7 @@
   <body>
     (... contents ...)
 
-    <script src="https://id8.co.kr/pub.js?pc={pub_code}&ac={area_code}"></script>
+    <script src="https://{domain}/pub.js?pc={pub_code}&ac={area_code}"></script>
     <script>
       $(document).ready(function() {
         ID8.init();
