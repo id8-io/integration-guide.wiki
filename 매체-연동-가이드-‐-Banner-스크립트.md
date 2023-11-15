@@ -42,8 +42,8 @@
         ID8.init();
 
         ID8.banner([
-          {canvasId: 'div#id', width: '240px', height: '50px', affilationId: '하위 매체 구분자'},
-          {canvasId: 'div#id2', width: '240px', height: '50px', affilationId: '하위 매체 구분자'}
+          {canvasId: 'div#id', width: '240px', height: '50px', affiliationId: '하위 매체 구분자'},
+          {canvasId: 'div#id2', width: '240px', height: '50px', affiliationId: '하위 매체 구분자'}
           ...
         ]);
         // or
