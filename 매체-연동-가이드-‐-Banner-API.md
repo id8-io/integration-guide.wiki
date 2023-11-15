@@ -1,15 +1,16 @@
-RTB 프로토콜 지원 범위
+# RTB 프로토콜 지원 범위
+
 IDEATE SSP는 IAB OpenRTB API 2.5 규격에 기반한 IDEATE SSP RTB 프로토콜을 통해 RTB 입찰 요청과 응답을 처리하고 있으며, 다른 버전도 일부 지원하고 있습니다. IDEATE SSP RTB API는 OpenRTB API 프로토콜 전체 범위를 지원하지는 않기에 이 문서에 포함되지 않은 내용은 지원이 보장되지 않으며, OpenRTB API 와 IDEATE RTB API에서 차이가 있을 시 IDEATE RTB API 를 우선합니다. 지원 프로토콜의 범위는 여러 상황에 따라 변경될 수 있습니다.
 
 IAB는 온라인 마케팅 표준화 등을 진행하는 협회로 RTB 표준화를 위한 가이드 문서를 제공하고 있습니다.
 아래 URL에서 OpenRTB API 문서를 다운받으실 수 있습니다.
 
-IAB OpenRTB API 2.5
-https://iabtechlab.com/standards/openrtb/
-IAB OpenRTB Dynamic Native Ads API 1.2
-https://iabtechlab.com/standards/openrtb-native/
-IAB Video Ad Serving Template(VAST) 3.0
-https://iabtechlab.com/standards/vast/
+* IAB OpenRTB API 2.5
+* https://iabtechlab.com/standards/openrtb/
+* IAB OpenRTB Dynamic Native Ads API 1.2
+* https://iabtechlab.com/standards/openrtb-native/
+* IAB Video Ad Serving Template(VAST) 3.0
+* https://iabtechlab.com/standards/vast/
 
 
 # 준비 사항
