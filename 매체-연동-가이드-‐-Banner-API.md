@@ -109,3 +109,6 @@ GET https://{domain}/ads.banner?version=&publisher=&media=
 | 2  | 잘못된 요청 광고      |
 | 3  | 잘못된 파라미터 정보 전달 |
 | 4  | 광고 없음          |
+
+
+상기 연동 가이드 관련해서 문의 사항이 있으실 경우 dev@id8.co.kr로 연락 주시길 바랍니다.
