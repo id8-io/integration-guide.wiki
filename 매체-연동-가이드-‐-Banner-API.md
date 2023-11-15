@@ -5,7 +5,7 @@ RTB API는 OpenRTB API 프로토콜 전체 범위를 지원하지는 않기에 �
 IDEATE RTB API 를 우선합니다. 지원 프로토콜의 범위는 여러 상황에 따라 변경될 수 있습니다.
 
 IAB는 온라인 마케팅 표준화 등을 진행하는 협회로 RTB 표준화를 위한 가이드 문서를 제공하고 있습니다.
-필요 시 아래 URL에서 OpenRTB API 문서 확인이 가능합니다.
+필요 시 아래 링크에서 OpenRTB API 문서 확인이 가능합니다.
 
 - [IAB OpenRTB API 2.5](https://iabtechlab.com/standards/openrtb/)
 - [IAB OpenRTB Dynamic Native Ads API 1.2](https://iabtechlab.com/standards/openrtb-native/)
@@ -41,17 +41,34 @@ GET https://{domain}/ads.banner?version=&publisher=&media=
 
 #### 디바이스 정보
 
-| 필드           | 유형      | 필수 | 설명                     |
-|--------------|---------|:--:|------------------------|
-| `appName`    | string  | Y  | App 이름 (Web일 경우 브라우저 이름)                |
-| `appCode`    | string  | Y  | App 코드명 (Web일 경우 브라우저 코드명)                |
-| `appVersion` | string  | Y  | App 버전 (Web일 경우 브라우저 버전)                 |
-| `os`         | integer | Y  | 1: Web, 2: iOS, 3: AOS |
-| `osVersion`  | string  | N  | OS 버전 (권장)             |
-| `lang`       | string  | N  | 언어 코드 (권장)             |
-| `ua`         | string  | N  | User Agent (권장)        |
-| `sw`         | integer | N  | 화면 가로사이즈 (권장)          |
-| `sh`         | integer | N  | 화면 세로사이즈 (권장)          |
+| 필드           | 유형      | 필수 | 설명                         |
+|--------------|---------|:--:|----------------------------|
+| `appName`    | string  | Y  | App 이름 (Web일 경우 브라우저 이름)   |
+| `appCode`    | string  | Y  | App 코드명 (Web일 경우 브라우저 코드명) |
+| `appVersion` | string  | Y  | App 버전 (Web일 경우 브라우저 버전)   |
+| `os`         | integer | Y  | 1: Web, 2: iOS, 3: AOS     |
+| `osVersion`  | string  | N  | OS 버전 (권장)                 |
+| `lang`       | string  | N  | 언어 코드 (권장)                 |
+| `ua`         | string  | N  | User Agent (권장)            |
+| `sw`         | integer | N  | 화면 가로사이즈 (권장)              |
+| `sh`         | integer | N  | 화면 세로사이즈 (권장)              |
+
+### 요청 예시
+
+#### Web
+
+```shell
+curl \
+  -X GET \
+  https://{domain}/ads.banner?version=1 \
+  &publisher={publisher_code}&media={media_code}&section={section_code} \
+  &requestId=263ad457-b56b-4664-bb29-3868a9189e5f \
+  &bWidth=320px&bHeight=50px \
+  &appName=Netscape&appCode=Mozilla&appVersion=5.0%20%28Macintosh%3B%20Intel%20Mac%20OS%20X%2010_15_7%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F119.0.0.0%20Safari%2F537.36 \
+  &os=1&osVersion=Mac%20OS%20X%2010_15_7 \
+  &ua=Mozilla%2F5.0%20%28Macintosh%3B%20Intel%20Mac%20OS%20X%2010_15_7%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F119.0.0.0%20Safari%2F537.36 \
+  &lang=ko-KR&sw=1200&sh=700
+```
 
 ### 응답
 
@@ -121,15 +138,15 @@ GET https://{domain}/ads.banner?version=&publisher=&media=
   "ads": [
     {
       "campCode": "1",
-      "adGroupCode": "",
-      "adCode": "",
+      "adGroupCode": "1",
+      "adCode": "1",
       "imagePath": "https://id8.co.kr",
       "imageName": "",
       "clickOption": "",
       "clickAction": "",
       "landingUrl": "",
       "bgColor": "ffffff",
-      "width": "200px",
+      "width": "320px",
       "height": "50px",
       "endDt": "1704121199000",
       "impAPI": "",
