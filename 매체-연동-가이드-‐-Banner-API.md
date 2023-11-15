@@ -5,11 +5,11 @@ IDEATE SSP는 IAB OpenRTB API 2.5 규격에 기반한 IDEATE SSP RTB 프로토�
 IAB는 온라인 마케팅 표준화 등을 진행하는 협회로 RTB 표준화를 위한 가이드 문서를 제공하고 있습니다.
 아래 URL에서 OpenRTB API 문서를 다운받으실 수 있습니다.
 
-* IAB OpenRTB API 2.5
+IAB OpenRTB API 2.5
 * https://iabtechlab.com/standards/openrtb/
-* IAB OpenRTB Dynamic Native Ads API 1.2
+IAB OpenRTB Dynamic Native Ads API 1.2
 * https://iabtechlab.com/standards/openrtb-native/
-* IAB Video Ad Serving Template(VAST) 3.0
+IAB Video Ad Serving Template(VAST) 3.0
 * https://iabtechlab.com/standards/vast/
 
 
