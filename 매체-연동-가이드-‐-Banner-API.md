@@ -111,4 +111,4 @@ GET https://{domain}/ads.banner?version=&publisher=&media=
 | 4  | 광고 없음          |
 
 
-상기 연동 가이드 관련해서 문의 사항이 있으실 경우 dev@id8.co.kr로 연락 주시길 바랍니다.
+상기 연동 가이드 관련해서 문의 사항이 있으실 경우 dv@id8.co.kr로 연락 주시길 바랍니다.
