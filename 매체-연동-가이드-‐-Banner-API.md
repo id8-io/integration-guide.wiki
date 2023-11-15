@@ -43,9 +43,9 @@ GET https://{domain}/ads.banner?version=&publisher=&media=
 
 | 필드           | 유형      | 필수 | 설명                     |
 |--------------|---------|:--:|------------------------|
-| `appName`    | string  | Y  | App 이름                 |
-| `appCode`    | string  | Y  | App 코드명                |
-| `appVersion` | string  | Y  | App 버전                 |
+| `appName`    | string  | Y  | App 이름 (Web일 경우 브라우저 이름)                |
+| `appCode`    | string  | Y  | App 코드명 (Web일 경우 브라우저 코드명)                |
+| `appVersion` | string  | Y  | App 버전 (Web일 경우 브라우저 버전)                 |
 | `os`         | integer | Y  | 1: Web, 2: iOS, 3: AOS |
 | `osVersion`  | string  | N  | OS 버전 (권장)             |
 | `lang`       | string  | N  | 언어 코드 (권장)             |
