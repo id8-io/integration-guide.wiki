@@ -51,5 +51,25 @@ pod install --repo-update
 
 CocoaPods의 사용 방법 등 자세한 사항은 [공식 문서](https://guides.cocoapods.org/using/using-cocoapods)를 확인해주세요
 
+
+## 설정하기
+
+### Info.plist 업데이트
+**관리자 콘솔에서 발급 혹은 IDEATE 관리자에게 전달 받은 `publisher`, `media` 키가 필요합니다.**
+
+`publisher`키는 IADPublisherIdentifier로 입력합니다.
+`media`키는 IADApplicationIdentifier로 입력합니다.
+
+```xml
+...
+<key>IADPublisherIdentifier</key>
+<string>i8-adc-pub-126412831823-45789723847</string>
+<key>IADApplicationIdentifier</key>
+<string>i8-adc-app-1239070457-92812739813</string>
+...
+```
+
+다음 단계는 ADCore iOS SDK 사용법을 확인해주세요.
+
 ----
 상기 연동 가이드 관련해서 문의 사항이 있으실 경우 [dv@id8.co.kr](mailto:dv@id8.co.kr)로 연락 주시길 바랍니다.
