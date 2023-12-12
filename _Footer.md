@@ -1,1 +1,1 @@
-Copyright © 2023 IDEATE Inc. All rights reserved.
+Copyright © 2023 Ideate Inc. All rights reserved.
