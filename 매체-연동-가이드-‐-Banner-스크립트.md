@@ -45,7 +45,10 @@
     <script src="https://{domain}/pub.js?pc={pub_code}&ac={area_code}"></script>
     <script>
       $(document).ready(function() {
-        ID8.init();
+        ID8.init({
+          pub_code: "",
+          media_code: ""
+        });
 
         ID8.banner([
           {canvasId: 'div#id', width: '240px', height: '50px', affiliationId: '하위 매체 구분자'},
