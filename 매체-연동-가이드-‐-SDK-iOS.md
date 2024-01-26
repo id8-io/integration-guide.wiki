@@ -1,6 +1,6 @@
 # RTB 프로토콜 지원 범위
 
-ADCore는 IAB OpenRTB API 2.5 규격에 기반한 ADCore RTB 프로토콜을 통해 RTB 입찰 요청과 응답을 처리하고 있으며, 다른 버전도 일부 지원하고 있습니다. ADCore RTB API는 OpenRTB API 프로토콜 전체 범위를 지원하지는 않기에 이 문서에 포함되지 않은 내용은 지원이 보장되지 않으며, OpenRTB API 와 ADCore RTB API에서 차이가 있을 시 ADCore RTB API 를 우선합니다. 지원 프로토콜의 범위는 여러 상황에 따라 변경될 수 있습니다.
+AdCore는 IAB OpenRTB API 2.5 규격에 기반한 ADCore RTB 프로토콜을 통해 RTB 입찰 요청과 응답을 처리하고 있으며, 다른 버전도 일부 지원하고 있습니다. AdCore RTB API는 OpenRTB API 프로토콜 전체 범위를 지원하지는 않기에 이 문서에 포함되지 않은 내용은 지원이 보장되지 않으며, OpenRTB API 와 AdCore RTB API에서 차이가 있을 시 AdCore RTB API 를 우선합니다. 지원 프로토콜의 범위는 여러 상황에 따라 변경될 수 있습니다.
 
 IAB는 온라인 마케팅 표준화 등을 진행하는 협회로 RTB 표준화를 위한 가이드 문서를 제공하고 있습니다.
 필요 시 아래 링크에서 OpenRTB API 문서 확인이 가능합니다.
@@ -13,11 +13,11 @@ IAB는 온라인 마케팅 표준화 등을 진행하는 협회로 RTB 표준화
 
 ## 사전 준비 사항
 
-1. 연동을 위해선 ADCore 콘솔에서 발급 혹은 Ideate ADCore 관리자에게 발급 받은 키가 필요합니다.
+1. 연동을 위해선 AdCore 콘솔에서 발급 혹은 Ideate AdCore 관리자에게 발급 받은 키가 필요합니다.
 2. `Xcode 14.1` 버전 혹은 그 이상이 필요합니다.
 3. 타겟 버전이 `11.0` 혹은 그 이상이어야 합니다.
 
-## ADCore SDK 추가하기
+## AdCore SDK 추가하기
 
 ### Swift Package Manager
 
@@ -26,7 +26,7 @@ IAB는 온라인 마케팅 표준화 등을 진행하는 협회로 RTB 표준화
     ```html
     https://github.com/id8-io/adcore-ios-sdk
     ```
-3. 사용하실 ADCore SDK 버전 혹은 **Up to Next Major Version** 선택합니다.
+3. 사용하실 AdCore SDK 버전 혹은 **Up to Next Major Version** 선택합니다.
 
 추가가 완료되면 Xcode에서 자동으로 패키지를 다운로드하기 시작합니다.
 
@@ -67,7 +67,7 @@ CocoaPods의 사용 방법 등 자세한 사항은 [공식 문서](https://guide
 ...
 ```
 
-다음 단계는 ADCore iOS SDK 사용법을 확인해주세요.
+다음 단계는 AdCore iOS SDK 사용법을 확인해주세요.
 
 ----
 상기 연동 가이드 관련해서 문의 사항이 있으실 경우 [dv@id8.co.kr](mailto:dv@id8.co.kr)로 연락 주시길 바랍니다.
